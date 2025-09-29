@@ -9,6 +9,8 @@
 
 - I created a dynamic Sales Performance Dashboard using Excel Pivot Tables, **Sales Performance**
 
+- Python_Diwali_Sales_Analysis
+
 - 👨‍💻 All of my projects are available at [Git Hub](Git Hub)
 
 - 💬 Ask me about **SQL queries, Power BI dashboards, Excel automation (PivotTables, Power Query), and KPI reporting**
