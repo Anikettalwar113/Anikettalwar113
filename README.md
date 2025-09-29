@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aniket Talwar</h1>
-<h3 align="center">Aspiring Data Analyst | Skilled in SQL, Excel & Power BI | MIS Executive | Business Analyst</h3>
+<h3 align="center">Aspiring Data Analyst | Skilled in SQL, Excel Python & Power BI | MIS Executive | Business Analyst</h3>
 
 - 👯 I’m looking to collaborate on **Real-World Data Projects for Retail & E-commerce Analytics**
 
